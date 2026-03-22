@@ -1,0 +1,9 @@
+transformers
+torch
+soundfile
+pyttsx3
+nltk
+inflect
+g2p_en
+sentencepiece
+datasets
